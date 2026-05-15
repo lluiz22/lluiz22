@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Luiz Claudio Miranda Reiswwwwwwwwwwwwww
+# 👩🏻‍💻 Luiz Claudio Miranda Reis
 
 **``Desenvolvedor backend``**
 
@@ -8,7 +8,7 @@ Olá! Meu nome é luiz, nascido em Brasília. Atualmente curso Engenharia de Sof
 
 <div> 
   <a href="https://www.instagram.com/lluizreis_/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/BrenoCavalcante00" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+  <a href="https://www.linkedin.com/in/lluizreis" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
   
 </div>
 
